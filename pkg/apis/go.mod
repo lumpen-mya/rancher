@@ -46,7 +46,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
-	sigs.k8s.io/cluster-api/api v1.14.4
+	sigs.k8s.io/cluster-api/api v1.14.5
 )
 
 require (
